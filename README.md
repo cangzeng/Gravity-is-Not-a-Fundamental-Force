@@ -1,62 +1,74 @@
 ## Gravity is Not a Fundamental Force
 
-
-
 ## 📖 Introduction
 
-**Summary of Six Papers on Emergent Gravity**
+**Fourteen papers (A–N) on emergent gravity**
 
-Based on the six provided documents, this collective work presents a comprehensive theoretical framework arguing that gravity is not a fundamental force but an emergent thermodynamic and statistical phenomenon originating from the microscopic quantum structure of spacetime.
+This collection develops one thesis across fourteen papers: gravity is not a fundamental force but an
+emergent phenomenon of the microscopic quantum structure of spacetime. The argument starts from
+spacetime thermodynamics and the entropic force (A, D), treats the graviton as an emergent
+quasi-particle (B), works out how gravity and the other three forces appear inside black holes (C),
+and then moves the explanatory weight onto quantum information: mutual information and holographic
+duality (E), computational complexity (F), gauge redundancy in a spectral triple (G), the arrow that
+ties gravity to time (H), and information bits as the weave of geometry (I).
 
-The core thesis, developed across multiple papers, posits that gravity arises from entropy gradients and quantum information dynamics (e.g., entanglement entropy, quantum mutual information, computational complexity) governed by the holographic principle. This framework reinterprets spacetime geometry through concepts of entropic force, suggesting the Einstein field equations can be derived from thermodynamic laws and information theory rather than traditional quantum field theory. Consequently, the extreme weakness of gravity compared to other forces is explained not by a small coupling constant, but statistically through the holographic scaling of degrees of freedom, where information is encoded on boundaries rather than volumes.
+Papers J and K face the measure-theoretic objection directly: under a maximum-entropy prior the
+successful phase is rare, and K turns "rare" into a computable sampling framework over a
+self-referential lineage of universe nodes rather than an unconditional necessity claim. L–N recast
+the same content as a constraint-network problem: gravity as an emergent geometric order parameter
+(L), as a cross-phase topological-memory gradient (M), and finally as an exact accounting problem for
+constraint realizability, with a half-window zero-mode lower bound, an exact minimum, and a
+dimensional obstruction on the four-dimensional gate (N).
 
-The research offers falsifiable predictions, including corrections to gravitational wave signals from black hole mergers, specific non-Gaussianities in the Cosmic Microwave Background, and laboratory-based quantum simulation protocols for testing entropic force effects. By challenging the need for quantizing gravity and proposing that gravitons may be emergent quasi-particles, this work provides a paradigm shift towards understanding gravity through thermodynamics, quantum information, and emergence, potentially resolving long-standing issues like the hierarchy problem and non-renormalizability.
-## 📁 Repository Directory Structure 
+Every paper declares its own gaps rather than closing them by assertion: each one names the bridging
+hypothesis it needs, tags its statements `[proven]` / `[measured]` / `[programmatic]`, and registers
+the items it has not verified. Read them as conditional frameworks with an explicit debt list, not as
+established results. No decisive certificate either way is claimed here.
 
+## 📁 Repository Directory Structure
 
       Gravity is Not a Fundamental Force
 
 A.  Gravity is Not a Fundamental Force A; Spacetime Thermodynamics and the Emergence of Gravity
-
-B.  Gravity is Not a Fundamental Force B; Discusstion of the Particularity of Graviton
-
-C.  Gravity is Not a Fundamental Force C; Manifestations of Gravity and the Other Three Forces Inside Black Holes.
-
-D.  Gravity is Not a Fundamental Force D; Quantum Entanglement and Spacetime Entropic Force.
-
+B.  Gravity is Not a Fundamental Force B; Discussion of the Particularity of Graviton
+C.  Gravity is Not a Fundamental Force C; Manifestations of Gravity and the Other Three Forces Inside Black Holes
+D.  Gravity is Not a Fundamental Force D; Quantum Entanglement and Spacetime Entropic Force
 E.  Gravity is Not a Fundamental Force E; Emergent Gravity Theory Based on Quantum Mutual Information and Holographic Duality
-
 F.  Gravity is Not a Fundamental Force F; Quantum Complexity as the Emergence of Spacetime and Gravity
-
-
+G.  Gravity is Not a Fundamental Force G; Spacetime Arises from Gauge Redundancy
+H.  Gravity is Not a Fundamental Force H; Why Gravity Affects Time
+I.  Gravity is Not a Fundamental Force I; Spacetime is an Illusion, and Information Bits Weave Cosmic Geometry
+J.  Gravity is Not a Fundamental Force J; No Gravity, No Space, No Time, No Mathematics, and the Vast Majority of Cosmic Distributions
+K.  Gravity is Not a Fundamental Force K; Beyond Measure Zero — A Computable Framework for Necessarily Sampling a Four-Dimensional Lorentzian Universe in an Infinite-Order Self-Referential Lineage
+L.  Gravity is Not a Fundamental Force L; Gravity as an Emergent Geometric Order Parameter
+M.  Gravity is Not a Fundamental Force M; Gravity as an Emergent Geometric Gradient of Cross-Phase Topological Memory in Constraint Networks
+N.  Gravity is Not a Fundamental Force N; Exact Accounting of Constraint Realizability — Half-Window Zero-Mode Lower Bound, Exact Minimum, and the Dimensional Obstruction of the Four-Dimensional Gate
 
 ## 📚 List of Papers
 
+| # | Title | Authors | Year | Core content |
+| :--- | :--- | :--- | :--- | :--- |
+| A | [Spacetime Thermodynamics and the Emergence of Gravity](https://doi.org/10.5281/zenodo.17111933) | Zhou Changzheng, Zhou Ziqing | 2025 | emergence of gravity; entropic force; spacetime thermodynamics; holographic principle |
+| B | [Discussion of the Particularity of Graviton](https://doi.org/10.5281/zenodo.17111946) | Zhou Changzheng, Zhou Ziqing | 2025 | graviton as quasi-particle; spin; emergence of gravity; holographic principle |
+| C | [Manifestations of Gravity and the Other Three Forces Inside Black Holes](https://doi.org/10.5281/zenodo.17115757) | Zhou Changzheng, Zhou Ziqing | 2025 | gravity and the other three forces inside black holes; emergence; entropic force |
+| D | [Quantum Entanglement and Spacetime Entropic Force](https://doi.org/10.5281/zenodo.17115865) | Zhou Changzheng, Zhou Ziqing | 2025 | emergent gravity; quantum entanglement; entropic force; spacetime thermodynamics |
+| E | [Emergent Gravity Theory Based on Quantum Mutual Information and Holographic Duality](https://doi.org/10.5281/zenodo.17115873) | Zhou Changzheng, Zhou Ziqing | 2025 | quantum mutual information; holographic duality; quantum many-body systems; information geometry |
+| F | [Quantum Complexity as the Emergence of Spacetime and Gravity](https://doi.org/10.5281/zenodo.17118732) | Zhou Changzheng, Zhou Ziqing | 2025 | quantum complexity; circuit depth; holographic duality; emergence of geometry |
+| G | Spacetime Arises from Gauge Redundancy | Zhou Changzheng, Zhou Ziqing | 2026 | spectral triple; gauge redundancy; joint domain of validity `Djoint`; registration hypothesis D3; Q0–Q14 open items |
+| H | Why Gravity Affects Time | Zhou Changzheng, Zhou Ziqing | 2026 | frozen axiom layer A1–A5; bridging hypothesis B1 plus mapping debt M-gw; identifiability of κ under the scaling freedom s; failure tiers F0–F3 |
+| I | Spacetime is an Illusion, and Information Bits Weave Cosmic Geometry | Zhou Changzheng, Zhou Ziqing | 2026 | five conditional theorems; model-realisability gate; joint-compatibility table; failure of the joint premise as the master falsification channel |
+| J | No Gravity, No Space, No Time, No Mathematics, and the Vast Majority of Cosmic Distributions | Zhou Changzheng, Zhou Ziqing | 2026 | rarity theorems under a maximum-entropy prior; semantic bridging hypothesis S1; falsification interface N8 and escalation gap N9 |
+| K | Beyond Measure Zero — A Computable Framework for Necessarily Sampling a Four-Dimensional Lorentzian Universe in an Infinite-Order Self-Referential Lineage | Zhou Changzheng, Zhou Ziqing | 2026 | spectral-gap convergence for infinite-order objects; anomaly cancellation as an integer-lattice linear system; implicit function theorem and Sard; measure-zero sampling |
+| L | Gravity as an Emergent Geometric Order Parameter | Zhou Changzheng, Zhou Ziqing | 2026 | Boolean variables on a random 3-regular constraint graph; five theorems; null-space dimension locked to 10 under stated hypotheses; 24 registered pending items |
+| M | Gravity as an Emergent Geometric Gradient of Cross-Phase Topological Memory in Constraint Networks | Zhou Changzheng, Zhou Ziqing | 2026 | constraint-network ontology; bounded information loss and computability axioms; cross-phase topological memory; gravity as an emergent gradient |
+| N | Exact Accounting of Constraint Realizability — Half-Window Zero-Mode Lower Bound, Exact Minimum, and the Dimensional Obstruction of the Four-Dimensional Gate | Zhou Changzheng, Zhou Ziqing | 2026 | exact minimum of the zero-mode count in a half window; witness family and endpoint blind spot; theorem that the success phase is empty; the d_N = 4 obstruction is bridged, not identical, to four-dimensional spacetime |
 
+Years for A–F are the Zenodo deposit years carried over from the previous README; the PDFs themselves
+are dated November 2026 (A, B) and are the current revisions. DOIs are recorded only for A–F, where the deposit already exists. No DOI is claimed for G–N here;
+if a deposit exists it will be added when the number is verified, not guessed.
 
-###  Gravity is Not a Fundamental Force
+## ⁉️ Note
 
-| Title | Author | Year | Abstract |
-| :--- | :--- | :--- | :--- |
-| [Gravity is Not a Fundamental Force A; Spacetime Thermodynamics and the Emergence of Gravity]( https://doi.org/10.5281/zenodo.17111933) |  Zhou Changzheng,Zhou Ziqing| 2025 | emergence of gravity, entropic force, spacetime thermodynamics, holographic principle, quantum gravity|
-| [Gravity is Not a Fundamental Force B; Discusstion of the Particularity of Graviton](https://doi.org/10.5281/zenodo.17111946) |Zhou Changzheng, Zhou Ziqing | 2025  | graviton; spin; quasi-particle; emergence of gravity; holographic principle; quantum gravity|
-| [Gravity is Not a Fundamental Force C; Manifestations of Gravity and the Other Three Forces Inside Black Holes.](https://doi.org/10.5281/zenodo.17115757) |  Zhou Changzheng,Zhou Ziqing| 2025 |  Gravity; Emergence; Holographic Principle; Entropic Force; Cosmology; Black Holes|
-| [Gravity is Not a Fundamental Force D; Quantum Entanglement and Spacetime Entropic Force.](https://doi.org/10.5281/zenodo.17115865) |Zhou Changzheng, Zhou Ziqing | 2025| Emergent Gravity, Quantum Entanglement, Holographic Principle, Entropic Force, Spacetime Thermodynamics|
-| [Gravity is Not a Fundamental Force E; Emergent Gravity Theory Based on Quantum Mutual Information and Holographic Duality]( https://doi.org/10.5281/zenodo.17115873) |  Zhou Changzheng,Zhou Ziqing| 2025 |  Gravity; Emergence; Holographic Principle; Entropic Force; Cosmology; Black Holes|
-| [Gravity is Not a Fundamental Force F; Quantum Complexity as the Emergence of Spacetime and Gravity.](https://doi.org/10.5281/zenodo.17118732) |Zhou Changzheng, Zhou Ziqing | 2025|Emergent gravity, Quantum mutual information, Holographic duality, Quantum many-body systems, Quantum information geometry|
-
-
-
-
-
-
-
-
-
-
-## ⁉️ Note​
 The papers collected in this repository are for academic and research purposes only.
 All rights belong to the original authors and publishers. Please use them properly.
 If you find any broken links or errors in the documents, please contact me by submitting an issue.
-
-
