@@ -46,26 +46,26 @@ N.  Gravity is Not a Fundamental Force N; Exact Accounting of Constraint Realiza
 
 ## 📚 List of Papers
 
-| # | Title | Authors | Year | Core content |
+| # | Title | DOI (current deposit) | Year | Core content |
 | :--- | :--- | :--- | :--- | :--- |
-| A | [Spacetime Thermodynamics and the Emergence of Gravity](https://doi.org/10.5281/zenodo.17111933) | Zhou Changzheng, Zhou Ziqing | 2025 | emergence of gravity; entropic force; spacetime thermodynamics; holographic principle |
-| B | [Discussion of the Particularity of Graviton](https://doi.org/10.5281/zenodo.17111946) | Zhou Changzheng, Zhou Ziqing | 2025 | graviton as quasi-particle; spin; emergence of gravity; holographic principle |
-| C | [Manifestations of Gravity and the Other Three Forces Inside Black Holes](https://doi.org/10.5281/zenodo.17115757) | Zhou Changzheng, Zhou Ziqing | 2025 | gravity and the other three forces inside black holes; emergence; entropic force |
-| D | [Quantum Entanglement and Spacetime Entropic Force](https://doi.org/10.5281/zenodo.17115865) | Zhou Changzheng, Zhou Ziqing | 2025 | emergent gravity; quantum entanglement; entropic force; spacetime thermodynamics |
-| E | [Emergent Gravity Theory Based on Quantum Mutual Information and Holographic Duality](https://doi.org/10.5281/zenodo.17115873) | Zhou Changzheng, Zhou Ziqing | 2025 | quantum mutual information; holographic duality; quantum many-body systems; information geometry |
-| F | [Quantum Complexity as the Emergence of Spacetime and Gravity](https://doi.org/10.5281/zenodo.17118732) | Zhou Changzheng, Zhou Ziqing | 2025 | quantum complexity; circuit depth; holographic duality; emergence of geometry |
-| G | Spacetime Arises from Gauge Redundancy | Zhou Changzheng, Zhou Ziqing | 2026 | spectral triple; gauge redundancy; joint domain of validity `Djoint`; registration hypothesis D3; Q0–Q14 open items |
-| H | Why Gravity Affects Time | Zhou Changzheng, Zhou Ziqing | 2026 | frozen axiom layer A1–A5; bridging hypothesis B1 plus mapping debt M-gw; identifiability of κ under the scaling freedom s; failure tiers F0–F3 |
-| I | Spacetime is an Illusion, and Information Bits Weave Cosmic Geometry | Zhou Changzheng, Zhou Ziqing | 2026 | five conditional theorems; model-realisability gate; joint-compatibility table; failure of the joint premise as the master falsification channel |
-| J | No Gravity, No Space, No Time, No Mathematics, and the Vast Majority of Cosmic Distributions | Zhou Changzheng, Zhou Ziqing | 2026 | rarity theorems under a maximum-entropy prior; semantic bridging hypothesis S1; falsification interface N8 and escalation gap N9 |
-| K | Beyond Measure Zero — A Computable Framework for Necessarily Sampling a Four-Dimensional Lorentzian Universe in an Infinite-Order Self-Referential Lineage | Zhou Changzheng, Zhou Ziqing | 2026 | spectral-gap convergence for infinite-order objects; anomaly cancellation as an integer-lattice linear system; implicit function theorem and Sard; measure-zero sampling |
-| L | Gravity as an Emergent Geometric Order Parameter | Zhou Changzheng, Zhou Ziqing | 2026 | Boolean variables on a random 3-regular constraint graph; five theorems; null-space dimension locked to 10 under stated hypotheses; 24 registered pending items |
-| M | Gravity as an Emergent Geometric Gradient of Cross-Phase Topological Memory in Constraint Networks | Zhou Changzheng, Zhou Ziqing | 2026 | constraint-network ontology; bounded information loss and computability axioms; cross-phase topological memory; gravity as an emergent gradient |
-| N | Exact Accounting of Constraint Realizability — Half-Window Zero-Mode Lower Bound, Exact Minimum, and the Dimensional Obstruction of the Four-Dimensional Gate | Zhou Changzheng, Zhou Ziqing | 2026 | exact minimum of the zero-mode count in a half window; witness family and endpoint blind spot; theorem that the success phase is empty; the d_N = 4 obstruction is bridged, not identical, to four-dimensional spacetime |
+| A | Spacetime Thermodynamics and the Emergence of Gravity | [10.5281/zenodo.24623615](https://doi.org/10.5281/zenodo.24623615) | 2026 | emergence of gravity; entropic force; spacetime thermodynamics; holographic principle |
+| B | Discussion of the Particularity of Graviton | [10.5281/zenodo.24623816](https://doi.org/10.5281/zenodo.24623816) | 2026 | graviton as quasi-particle; spin; emergence of gravity; holographic principle |
+| C | Manifestations of Gravity and the Other Three Forces Inside Black Holes | [10.5281/zenodo.24623939](https://doi.org/10.5281/zenodo.24623939) | 2026 | gravity and the other three forces inside black holes; emergence; entropic force |
+| D | Quantum Entanglement and Spacetime Entropic Force | [10.5281/zenodo.24624323](https://doi.org/10.5281/zenodo.24624323) | 2026 | emergent gravity; quantum entanglement; entropic force; spacetime thermodynamics |
+| E | Emergent Gravity Theory Based on Quantum Mutual Information and Holographic Duality | [10.5281/zenodo.24624601](https://doi.org/10.5281/zenodo.24624601) | 2026 | quantum mutual information; holographic duality; quantum many-body systems; information geometry |
+| F | Quantum Complexity as the Emergence of Spacetime and Gravity | [10.5281/zenodo.24643583](https://doi.org/10.5281/zenodo.24643583) | 2026 | quantum complexity; circuit depth; holographic duality; emergence of geometry |
+| G | Spacetime Arises from Gauge Redundancy | [10.5281/zenodo.24644179](https://doi.org/10.5281/zenodo.24644179) | 2026 | spectral triple; gauge redundancy; joint domain of validity `Djoint`; registration hypothesis D3; Q0–Q14 open items |
+| H | Why Gravity Affects Time | [10.5281/zenodo.24644741](https://doi.org/10.5281/zenodo.24644741) | 2026 | frozen axiom layer A1–A5; bridging hypothesis B1 plus mapping debt M-gw; identifiability of κ under the scaling freedom s; failure tiers F0–F3 |
+| I | Spacetime is an Illusion, and Information Bits Weave Cosmic Geometry | [10.5281/zenodo.24648680](https://doi.org/10.5281/zenodo.24648680) | 2026 | five conditional theorems; model-realisability gate; joint-compatibility table; failure of the joint premise as the master falsification channel |
+| J | No Gravity, No Space, No Time, No Mathematics, and the Vast Majority of Cosmic Distributions | [10.5281/zenodo.24648892](https://doi.org/10.5281/zenodo.24648892) | 2026 | rarity theorems under a maximum-entropy prior; semantic bridging hypothesis S1; falsification interface N8 and escalation gap N9 |
+| K | Beyond Measure Zero — A Computable Framework for Necessarily Sampling a Four-Dimensional Lorentzian Universe in an Infinite-Order Self-Referential Lineage | [10.5281/zenodo.24672283](https://doi.org/10.5281/zenodo.24672283) | 2026 | spectral-gap convergence for infinite-order objects; anomaly cancellation as an integer-lattice linear system; implicit function theorem and Sard; measure-zero sampling |
+| L | Gravity as an Emergent Geometric Order Parameter | [10.5281/zenodo.24672395](https://doi.org/10.5281/zenodo.24672395) | 2026 | Boolean variables on a random 3-regular constraint graph; five theorems; null-space dimension locked to 10 under stated hypotheses; 24 registered pending items |
+| M | Gravity as an Emergent Geometric Gradient of Cross-Phase Topological Memory in Constraint Networks | [10.5281/zenodo.24672679](https://doi.org/10.5281/zenodo.24672679) | 2026 | constraint-network ontology; bounded information loss and computability axioms; cross-phase topological memory; gravity as an emergent gradient |
+| N | Exact Accounting of Constraint Realizability — Half-Window Zero-Mode Lower Bound, Exact Minimum, and the Dimensional Obstruction of the Four-Dimensional Gate | [10.5281/zenodo.24685174](https://doi.org/10.5281/zenodo.24685174) | 2026 | exact minimum of the zero-mode count in a half window; witness family and endpoint blind spot; theorem that the success phase is empty; the d_N = 4 obstruction is bridged, not identical, to four-dimensional spacetime |
 
-Years for A–F are the Zenodo deposit years carried over from the previous README; the PDFs themselves
-are dated November 2026 (A, B) and are the current revisions. DOIs are recorded only for A–F, where the deposit already exists. No DOI is claimed for G–N here;
-if a deposit exists it will be added when the number is verified, not guessed.
+Every paper now points at its current Zenodo deposit. A–F and G–M each have an earlier 2025 (M: earlier 2026)
+deposit as well; the newer number is the one listed, because the PDFs in this repository are the 2026 revisions.
+The DOI lines were taken from the `DOI.txt` in each paper's own working folder, not reconstructed.
 
 ## ⁉️ Note
 
