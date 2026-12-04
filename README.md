@@ -1,5 +1,10 @@
 ## Gravity is Not a Fundamental Force
 
+> **Navigation**: This repository is **citation material** for the
+> [agent-math-ledger](https://github.com/cangzeng/agent-math-ledger) register, not a claim board.
+> Every claim stated here is **SUSPENDED** until a protocol slot is filled and a checker accepts
+> the evidence. Prose does not change a state. See the register for current status.
+
 ## 📖 Introduction
 
 **Fourteen papers (A–N) on emergent gravity**
